@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>My Game</title>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            background: #000;
+        }
+
+        canvas {
+            display: block;
+        }
+
+        /* style.css または <style> タグの中 */
+        #controls {
+            position: fixed;
+            bottom: 20px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            /* ボタン同士の間隔 */
+        }
+
+        #controls button {
+            padding: 15px 25px;
+            font-size: 20px;
+            border-radius: 10px;
+            border: none;
+            background: white;
+            box-shadow: 0 4px #999;
+        }
+
+        #controls button:active {
+            box-shadow: none;
+            transform: translateY(4px);
+            /* 押した時に少し凹む演出 */
+        }
+    </style>
+</head>
+
+<body>
+    <canvas id="gameCanvas"></canvas>
+    <script src="script.js"></script>
+    <div id="controls">
+        <button onclick="play('rock')">✊ グー</button>
+        <button onclick="play('scissors')">✌️ チョキ</button>
+        <button onclick="play('paper')">🖐️ パー</button>
+    </div>
+</body>
+
+</html>
